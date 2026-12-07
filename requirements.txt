@@ -3,7 +3,7 @@ freezegun==1.5.5
 google-cloud-storage==3.17.2
 google-genai==3.6.1
 pydantic==2.14.4
-pyOpenSSL==26.4.0
+pyOpenSSL==26.5.1
 pytest==9.2.0
 python-dotenv==1.2.4
 python-multipart==0.0.34
