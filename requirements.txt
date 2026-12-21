@@ -1,6 +1,6 @@
 fastapi[standard]==0.167.0
 freezegun==1.5.5
-google-cloud-storage==3.18.0
+google-cloud-storage==3.18.2
 google-genai==3.9.0
 pydantic==2.14.4
 pyOpenSSL==26.5.1
